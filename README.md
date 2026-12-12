@@ -1,10 +1,16 @@
-<img src="./bergonyx.png" width="76" alt="Bergonyx">
+![Bergonyx — Software development cooperative](./cover.png)
 
-# Bergonyx
+We build **AI agents, fintech infrastructure, travel platforms and smart contracts**. Our work starts with questions that affect customers directly. If a hotel supplier stops responding after a booking request, can the guest safely try again?
 
-We’re a software development cooperative building AI agents, financial software, travel platforms and smart contracts.
+[Discuss a project](https://www.bergonyx.com/contact.html) · [How our cooperative works](https://www.bergonyx.com/cooperative.html)
 
-A hotel supplier times out after a booking request. Did the reservation go through? Can the customer safely try again? These are the kinds of questions we work through with product teams before writing the first integration.
+## Engineering example
+
+### [When should a travel agent ask for approval?](https://github.com/Bergonyx/Bergonyx/tree/main/examples/ai-agent-approval)
+
+A guest approves a two-night stay for €248. The supplier returns a higher price. Can the agent proceed?
+
+In this [runnable Python example](https://github.com/Bergonyx/Bergonyx/blob/main/examples/ai-agent-approval/approval.py), approval covers one hotel, one date range and one price. SQLite lets only one worker claim the approved proposal, even when two workers try at once. [Run the tests](https://github.com/Bergonyx/Bergonyx/blob/main/examples/ai-agent-approval/test_approval.py) to explore what happens when the quote changes or approval expires.
 
 ## Selected work
 

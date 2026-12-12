@@ -1,0 +1,16 @@
+name: Engineering examples
+on:
+  push:
+    paths: ['examples/**', '.github/workflows/examples.yml']
+  pull_request:
+    paths: ['examples/**', '.github/workflows/examples.yml']
+permissions:
+  contents: read
+jobs:
+  approval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s examples/ai-agent-approval -v
