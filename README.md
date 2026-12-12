@@ -21,4 +21,6 @@ A hotel supplier times out after a booking request. Did the reservation go throu
 - [The moment an assistant needs approval](https://www.bergonyx.com/insights/the-moment-an-assistant-needs-approval.html) — where to put human confirmation in an AI workflow.
 - [What a token balance leaves out](https://www.bergonyx.com/insights/what-a-token-balance-leaves-out.html) — how to determine which rights a holder can exercise.
 
-[Website](https://www.bergonyx.com/) · [Our cooperative](https://www.bergonyx.com/cooperative.html) · [Victor Berg on LinkedIn](https://www.linkedin.com/in/bergvictor/) · [Discuss a project](https://www.bergonyx.com/contact.html)
+[Website](https://www.bergonyx.com/) · [Our cooperative](https://www.bergonyx.com/cooperative.html) · [Discuss a project](https://www.bergonyx.com/contact.html)
+
+[LinkedIn](https://www.linkedin.com/showcase/bergonyx/) · [DEV Community](https://dev.to/bergonyx) · [Medium](https://medium.com/@bergonyx) · [X](https://x.com/bergonyx)
