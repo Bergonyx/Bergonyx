@@ -1,0 +1,24 @@
+<img src="./bergonyx.png" width="76" alt="Bergonyx">
+
+# Bergonyx
+
+We’re a software development cooperative building AI agents, financial software, travel platforms and smart contracts.
+
+A hotel supplier times out after a booking request. Did the reservation go through? Can the customer safely try again? These are the kinds of questions we work through with product teams before writing the first integration.
+
+## Selected work
+
+| Project | Engineering focus |
+| --- | --- |
+| [Homeunity Travel Club](https://www.bergonyx.com/work/travel-club.html) | Connecting travel suppliers and keeping booking status clear when a provider is slow to respond. |
+| [Simply Exchange](https://www.bergonyx.com/work/simply-exchange.html) | Combining order books and automated market makers in a non-custodial trading platform. |
+| [Homeunity · Digital asset rights](https://www.bergonyx.com/work/homeunity-rights.html) | Separating property ownership, cash flow participation and travel benefits in the registry and smart contracts. |
+| [Simply Neobank](https://www.bergonyx.com/work/simply-neobank.html) | Designing account and payment workflows around banking partner integrations. |
+
+## Engineering notes
+
+- [When a booking times out](https://www.bergonyx.com/insights/when-a-booking-times-out.html) — how to handle an uncertain result before retrying.
+- [The moment an assistant needs approval](https://www.bergonyx.com/insights/the-moment-an-assistant-needs-approval.html) — where to put human confirmation in an AI workflow.
+- [What a token balance leaves out](https://www.bergonyx.com/insights/what-a-token-balance-leaves-out.html) — how to determine which rights a holder can exercise.
+
+[Website](https://www.bergonyx.com/) · [Our cooperative](https://www.bergonyx.com/cooperative.html) · [Victor Berg on LinkedIn](https://www.linkedin.com/in/bergvictor/) · [Discuss a project](https://www.bergonyx.com/contact.html)
